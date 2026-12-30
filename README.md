@@ -6,7 +6,7 @@ An end-to-end data analytics project answering one core business question:
 
 > **Which two stores require deeper investigation, what is broken in each, and what is the potential monthly financial improvement?**
 
-Built using **Excel / Power Query**, **MySQL**, and an **interactive HTML dashboard**.
+Built using **Excel / Power Query**, **MySQL**, and an **interactive Streamlit dashboard**.
 
 ---
 
