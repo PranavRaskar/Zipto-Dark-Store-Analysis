@@ -343,8 +343,8 @@ Potential promo-floor leakage was quantified
 
 * **Excel / Power Query** — Data cleaning and preprocessing
 * **MySQL** — Data analysis and validation
-* **HTML / CSS / JavaScript** — Interactive dashboard
-* **GitHub** — Project hosting
+* **Streamlit** — Interactive dashboard
+
 
 ---
 
